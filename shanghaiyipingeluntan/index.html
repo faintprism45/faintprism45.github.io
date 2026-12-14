@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海一品阁论坛_海派文化雅集交流_沪上茶事收藏社群</title>
+<meta name="description" content="上海一品阁论坛是沪上海派文化雅集与茶事、器物、城市生活分享的交流平台，汇聚藏友、茶人、手作艺术家同好，定期举办线下雅集与主题讨论，欢迎加入。">
+<meta name="keywords" content="上海一品阁论坛,海派文化雅集,沪上茶事,器物收藏,城市生活社群">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="上海一品阁论坛｜海派文化雅集交流社群">
+<meta property="og:description" content="上海一品阁论坛聚合茶事、器物、雅集与城市生活话题，提供线上讨论与线下雅集活动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yipinge-forum.example/">
+<style>
+:root{
+  --ink:#16233a;
+  --ink-2:#2c3a55;
+  --teal:#1d6f6a;
+  --teal-light:#2f9189;
+  --gold:#b98a4b;
+  --paper:#f4f6f7;
+  --paper-2:#ffffff;
+  --line:#dde4e7;
+  --muted:#5c6b7a;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,35,58,.09);
+  --shadow-hover:0 18px 44px rgba(22,35,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(.96rem,0.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+::selection{background:#1d6f6a;color:#fff}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.2rem;letter-spacing:.04em;color:var(--ink);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--teal),var(--ink));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(29,111,106,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:#e8f2f1;color:var(--teal);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#16233a 0%,#1d6f6a 100%);
+  color:#fff;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;
+  width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(185,138,75,.4),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);
+  align-items:center;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.75rem,1.2rem + 2.6vw,2.9rem);
+  line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.01em;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:#ffd9a3;border:1px solid rgba(255,217,163,.5);
+  padding:.2rem .7rem;border-radius:999px;margin:0;
+}
+.hero p.lead{
+  font-size:clamp(.98rem,.94rem + .3vw,1.12rem);
+  color:#e6eff0;max-width:46rem;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--gold);color:#22180a;box-shadow:0 10px 24px rgba(185,138,75,.4)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#caa066}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;
+  margin-top:2.2rem;position:relative;z-index:1;
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.7rem .5rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.3rem;color:#ffd9a3;line-height:1.4}
+.stat span{font-size:.8rem;color:#d8e5e6}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:52rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1.1rem + 1.1vw,1.85rem);
+  margin:0 0 .5rem;line-height:1.4;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--teal),var(--gold));margin-top:.6rem;
+}
+.section-head p{color:var(--muted);margin:.7rem 0 0}
+.alt-bg{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d6d4;
+}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#e9eef0}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.06rem;margin:0;line-height:1.5}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--teal);background:#e6f2f1;border-radius:999px;padding:.16rem .6rem;
+  align-self:flex-start;
+}
+.card-meta{
+  margin-top:auto;display:flex;justify-content:space-between;align-items:center;
+  gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);
+  font-size:.8rem;color:var(--muted);
+}
+
+/* Topic list */
+.topic-list{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.topic-item{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.8rem 1rem;transition:border-color .2s,box-shadow .2s,background .2s;
+}
+.topic-item:hover{border-color:#b8d3d1;box-shadow:var(--shadow);background:#fbfdfd}
+.topic-item .t-main{display:flex;flex-direction:column;gap:.2rem;min-width:0}
+.topic-item .t-title{font-weight:700;font-size:.98rem}
+.topic-item .t-sub{font-size:.83rem;color:var(--muted)}
+.topic-item .t-stat{font-size:.8rem;color:var(--gold);font-weight:700;white-space:nowrap}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip.active{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 6px 16px rgba(29,111,106,.3)}
+.search-wrap{display:flex;gap:.4rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;
+  font-size:.9rem;min-width:min(220px,60vw);background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(29,111,106,.15)}
+.result-note{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.empty-note{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;
+  padding:1.6rem;text-align:center;color:var(--muted);
+}
+
+/* Feature / about */
+.feature-band{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+.feature-band figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.feature-band figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feature-text h2{margin-top:0}
+.feature-text ul{padding-left:1.1rem;color:var(--ink-2)}
+.feature-text li{margin-bottom:.5rem}
+
+/* Events */
+.event-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.8rem;font-weight:600;padding:.3rem .8rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--teal);color:var(--teal)}
+.mini-btn.liked{background:#fdeceb;border-color:#e8a19c;color:#b0312a}
+.mini-btn.faved{background:#fdf5e4;border-color:#e0c193;color:#8d6420}
+.mini-btn.done{background:#e8f2f1;border-color:#a8cbc7;color:#13625c}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:64rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.99rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--teal)}
+.faq-q .arrow{transition:transform .25s;color:var(--teal);font-size:.85rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;color:var(--muted);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+
+/* Join / CTA */
+.cta{
+  background:linear-gradient(120deg,#1d6f6a,#16233a);color:#fff;
+  border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 24px 60px rgba(22,35,58,.25);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,1.05rem + 1vw,1.8rem)}
+.cta p{color:#dbe8e9;max-width:44rem;margin:0 auto 1.6rem}
+.cta .btn-primary{margin:0 .3rem}
+
+/* Footer */
+.site-footer{background:#101b2e;color:#c3cedb;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#c3cedb}
+.site-footer a:hover{color:#ffd9a3;text-decoration:none}
+.footer-about p{font-size:.88rem;color:#9fb0c3;margin:.6rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#8fa1b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:#16233a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.28);z-index:999;
+  transition:transform .3s ease;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,27,46,.6);z-index:998;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.5rem;max-width:32rem;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.12rem}
+.modal p{color:var(--muted);font-size:.92rem}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.9rem;margin:.6rem 0 1rem;resize:vertical;min-height:96px;
+}
+.modal-close{
+  margin-top:.6rem;background:var(--teal);color:#fff;border:none;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.quote{font-size:.88rem;color:var(--teal);background:#eef6f5;border-left:4px solid var(--teal);
+  padding:.6rem .9rem;border-radius:0 10px 10px 0;margin:2.4rem 0 0}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--teal);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(29,111,106,.45);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:640px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 34px rgba(22,35,58,.12);padding:.6rem 4vw .9rem;
+  }
+  .main-nav.show{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem;font-size:.98rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-band{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.5rem}
+  .stat{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:.6rem 1rem}
+  .stat strong{font-size:1.05rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-wrap{width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="上海一品阁论坛 首页">
+      <span class="logo-mark" aria-hidden="true">一</span>
+      <span>上海一品阁论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于论坛</a></li>
+        <li><a href="#topics">热门议题</a></li>
+        <li><a href="#salon">雅集活动</a></li>
+        <li><a href="#guides">入阁指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">海派文化 · 雅集交流</p>
+          <h1 id="hero-title">上海一品阁论坛：以茶与器物为缘，聚拢城市里的雅集同好</h1>
+          <p class="lead">上海一品阁论坛是一个以海派文化雅集为核心的交流社区，围绕茶事品鉴、器物收藏、手作工艺与城市生活美学展开日常讨论。论坛既提供公开的线上话题，也持续组织小规模的线下雅集，让写作者、藏友、茶人和手作艺术家在同一条街区里彼此认识。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#topics">浏览热门议题</a>
+            <a class="btn btn-ghost" href="#salon">查看雅集排期</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=70" alt="上海一品阁论坛雅集现场的工夫茶冲泡与青瓷茶盏" width="900" height="600" loading="eager">
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>12,600+</strong><span>注册阁友</span></div>
+        <div class="stat"><strong>48</strong><span>年度线下雅集</span></div>
+        <div class="stat"><strong>10</strong><span>社区频道</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">关于上海一品阁论坛</h2>
+        <p>论坛把“阁”理解为城市中一处可以停下来的空间：它有清晰的讨论秩序，也有缓慢生长的情谊。</p>
+      </div>
+      <div class="feature-band">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=70" alt="上海一品阁论坛茶席角落，木案上摆放茶则、茶针与线装书册" width="900" height="675" loading="lazy">
+        </figure>
+        <div class="feature-text">
+          <h3>从一间小众茶室到稳定的城市社群</h3>
+          <p>上海一品阁论坛最早源自一批常年在沪上茶室碰面的朋友，他们习惯在午后交换新得的茶样，也乐于把玩旧的紫砂壶、白瓷盖碗与竹编器物。随着讨论渐渐增多，一个可以沉淀文字、留下图片、保存记录的论坛形态便随之出现。今天的一品阁论坛既是资料库，也是会客厅：任何一位刚接触茶事或器物收藏的新人，都能在这里找到成体系的入门帖；而资深藏友则更愿意在这里讨论具体的窑口、泥料、年代判断与器物修复。</p>
+          <ul>
+            <li><strong>讨论有边界：</strong>鼓励具体、可验证的分享，拒绝空泛的夸饰与价格暗示。</li>
+            <li><strong>内容可追溯：</strong>每个热门帖都附注时间与出处，方便后来者查考。</li>
+            <li><strong>活动小而密：</strong>线下雅集多控制在十五至三十人，保证交流的质量。</li>
+            <li><strong>新人友好：</strong>设有专门的新手频道与答疑志愿者，避免“看不懂就退场”。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="quote">一品阁论坛相信，雅集的价值不在于器物多贵，而在于一场高质量的对话能把陌生人变成可以长期往来的朋友。</p>
+    </div>
+  </section>
+
+  <section id="topics" class="alt-bg" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="topics-title">热门议题与标签筛选</h2>
+        <p>以下议题来自一品阁论坛各频道的近期讨论。你可以按标签筛选，也可以直接输入关键词检索标题与摘要。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipGroup" role="group" aria-label="议题标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="tea">茶事</button>
+          <button class="chip" data-filter="ware">器物</button>
+          <button class="chip" data-filter="craft">手作</button>
+          <button class="chip" data-filter="city">城市生活</button>
+          <button class="chip" data-filter="history">海派史趣</button>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="topicSearch" placeholder="搜索议题、作者或关键词" aria-label="搜索议题">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 条议题</p>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tag="tea" data-key="岩茶 炭焙 冲泡 茶事">
+          <figure><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛茶事讨论：炭焙岩茶的干茶条索与汤色对比" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">茶事</span>
+            <h3>炭焙岩茶的汤感为何更“厚”？三次盲品记录</h3>
+            <p>从火功、走水到退火时间的差异，记录同一山场三款茶样的对比，供一品阁论坛茶友参考冲泡水温与出汤节奏。</p>
+            <div class="card-meta"><span>作者 · 阿澍</span><span>2026-11-26</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="ware" data-key="盖碗 白瓷 窑口 器物">
+          <figure><img src="https://images.unsplash.com/photo-1530968033775-2c92736b131e?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛器物讨论：手拉坯白瓷盖碗与釉面细节特写" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">器物</span>
+            <h3>白瓷盖碗的圈足与胎体：如何判断手感是否“过重”</h3>
+            <p>以三只不同产地的盖碗为例，讨论胎厚、圈足弧度与出汤流畅度之间的关系，附带一页可打印的挑选清单。</p>
+            <div class="card-meta"><span>作者 · 沈砚</span><span>2026-11-19</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="craft" data-key="竹编 手作 器物 修复">
+          <figure><img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛手作分享：竹编茶盘与手工修边的工作台场景" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>竹编茶盘的三道修边：手作者的耐心与返工</h3>
+            <p>记录一件竹编茶盘从选篾到收口的全过程，重点聊返工率、干湿变化，以及在一品阁论坛现场演示时的常见提问。</p>
+            <div class="card-meta"><span>作者 · 林雾</span><span>2026-11-12</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="city" data-key="城市生活 街区 步行 老建筑">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛城市生活话题：沪上老街区黄昏时分的街景与路灯" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">城市生活</span>
+            <h3>一条街的散步路线：从老建筑到藏在小楼里的茶室</h3>
+            <p>论坛成员整理的三公里步行路线，串起旧里弄、书店、小茶馆与器物小铺，适合周末独自慢走，也适合雅集前后的暖场。</p>
+            <div class="card-meta"><span>作者 · 岑野</span><span>2026-11-05</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="history" data-key="海派 史趣 文献 老照片">
+          <figure><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛海派史趣：旧书页、老照片与手写批注的桌面档案" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">海派史趣</span>
+            <h3>老广告里的茶具图样：一份沪上商业印刷品的细读</h3>
+            <p>依据几份旧商业印刷品，追踪器形与装饰纹样在上海街市中的流转，讨论与当代茶事审美之间的连续性。</p>
+            <div class="card-meta"><span>作者 · 顾明川</span><span>2026-10-28</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="tea" data-key="茶事 水 温度 品鉴">
+          <figure><img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛茶事话题：透明玻璃壶中翻滚的水与热气" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">茶事</span>
+            <h3>水的温度与气泡：一壶水如何影响整场品鉴</h3>
+            <p>从水质、煮沸次数到注水角度，梳理一品阁论坛茶友常提到的三个变量，并给出可复现的家庭冲煮建议。</p>
+            <div class="card-meta"><span>作者 · 苏延</span><span>2026-10-20</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关议题，请更换标签或关键词再试一次。</p>
+    </div>
+  </section>
+
+  <section id="salon" aria-labelledby="salon-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="salon-title">线下雅集与近期排期</h2>
+        <p>一品阁论坛的线下活动坚持小规模、可讨论、可记录。每场结束后的图文整理都会回存到论坛对应频道，供未能到场的阁友阅读。</p>
+      </div>
+      <div class="grid grid-2" id="salonGrid">
+        <article class="card" data-key="冬日 围炉 茶会">
+          <figure><img src="https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛冬季围炉茶会现场，多人围坐矮案共同冲泡" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">主题雅集</span>
+            <h3>冬日围炉茶会｜老白茶与乌龙的三轮对照</h3>
+            <p>时间：2026年12月13日 14:00 · 人数上限 24 人。现场按茶类分三桌，每桌配一位主持，围炉期间禁用手机通话，以便彼此听清对话。</p>
+            <div class="card-meta"><span>地点 · 徐汇区小茶室</span><span>¥168／人</span></div>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-id="s1" aria-pressed="false">👍 点赞 <span class="like-num">36</span></button>
+              <button class="mini-btn fav-btn" data-id="s1" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-key="器物 修复 工作坊">
+          <figure><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛器物修复工作坊，桌面摆放修补材料与陶瓷碎片" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">工作坊</span>
+            <h3>器物修补工作坊｜锔补与无痕胶的两种思路</h3>
+            <p>时间：2026年12月27日 13:30。由两位手作老师分别演示传统锔补与现代修复材料，学员可携带自藏残器一件到场实践。</p>
+            <div class="card-meta"><span>地点 · 杨浦区手作空间</span><span>¥299／人</span></div>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-id="s2" aria-pressed="false">👍 点赞 <span class="like-num">21</span></button>
+              <button class="mini-btn fav-btn" data-id="s2" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-key="城市 散步 街区">
+          <figure><img src="https://images.unsplash.com/photo-1509785307050-d4066910ec1e?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛城市慢行活动，傍晚的里弄街口与行人" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">慢行计划</span>
+            <h3>城市慢行计划｜三公里老街区与四家小店</h3>
+            <p>时间：2027年1月10日 09:30。路线全程约三公里，含两处老建筑外立面讲解与两家独立小店的短停，适合初次参加论坛活动的朋友。</p>
+            <div class="card-meta"><span>地点 · 虹口区集合</span><span>免费（需登记）</span></div>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-id="s3" aria-pressed="false">👍 点赞 <span class="like-num">44</span></button>
+              <button class="mini-btn fav-btn" data-id="s3" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-key="文献 分享 讲座">
+          <figure><img src="https://images.unsplash.com/photo-1459908676235-d5f02a50184b?auto=format&fit=crop&w=700&q=70" alt="上海一品阁论坛文献分享讲座，讲台上摊开的旧报刊资料" width="700" height="440" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">主题分享</span>
+            <h3>旧报刊里的茶事广告｜一场晚间小型讲座</h3>
+            <p>时间：2027年1月24日 19:00。以二十世纪沪上商业印刷品为线索，讨论器物图样的变化，讲座后设开放提问与自由翻阅环节。</p>
+            <div class="card-meta"><span>地点 · 静安区共享书屋</span><span>¥88／人</span></div>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-id="s4" aria-pressed="false">👍 点赞 <span class="like-num">18</span></button>
+              <button class="mini-btn fav-btn" data-id="s4" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="groups-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="groups-title">社区频道一览</h2>
+        <p>一品阁论坛目前开放十个频道，每个频道都有固定主持与置顶导读，新朋友可以从最感兴趣的入口进入。</p>
+      </div>
+      <ul class="topic-list">
+        <li class="topic-item">
+          <span class="t-main"><span class="t-title">茶事品鉴｜冲泡、火功与汤感记录</span><span class="t-sub">讨论水温、器型、出汤节奏与风味描述的措辞。</span></span>
+          <span class="t-stat">1,284 帖</span>
+        </li>
+        <li class="topic-item">
+          <span class="t-main"><span class="t-title">器物收藏｜陶瓷、紫砂、竹木与金属</span><span class="t-sub">关注器形、胎釉、款识与使用痕迹，鼓励上手分享。</span></span>
+          <span class="t-stat">962 帖</span>
+        </li>
+        <li class="topic-item">
+          <span class="t-main"><span class="t-title">手作工艺｜从选材到成品的过程记录</span><span class="t-sub">允许失败与返工，过程本身就是最值得保留的部分。</span></span>
+          <span class="t-stat">738 帖</span>
+        </li>
+        <li class="topic-item">
+          <span class="t-main"><span class="t-title">城市生活｜街巷、书店、茶馆与小铺</span><span class="t-sub">分享可步行抵达的日常去处，注重新鲜而非热度。</span></span>
+          <span class="t-stat">1,507 帖</span>
+        </li>
+        <li class="topic-item">
+          <span class="t-main"><span class="t-title">海派史趣｜文献、广告、老照片与口述</span><span class="t-sub">以可查证的材料拼出城市记忆的细节。</span></span>
+          <span class="t-stat">486 帖</span>
+        </li>
+        <li class="topic-item">
+          <span class="t-main"><span class="t-title">新人答疑｜第一次来一品阁论坛该看什么</span><span class="t-sub">志愿者轮流值守，48 小时内给出可操作的回复。</span></span>
+          <span class="t-stat">2,193 帖</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guides-title">入阁指南：如何在上海一品阁论坛开始第一次交流</h2>
+        <p>论坛不设门槛，但希望每位新朋友都能明白这里的交流习惯。下面四步是大多数阁友给出的第一条建议。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第一步</span>
+            <h3>先读置顶导读，再发第一帖</h3>
+            <p>每个频道顶部都有三到五条置顶帖，内容从术语解释到拍照规范。花二十分钟读完，你会发现提问被回答的效率高出很多。第一帖建议明确写出背景：你在什么场合、用了什么器物、遇到什么困惑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第二步</span>
+            <h3>用图说话，但不依赖图片</h3>
+            <p>一品阁论坛鼓励上传实拍照片，尤其是光线自然、包含比例参照的图片。同时，请用文字描述你的判断依据，因为图片会被压缩，文字才是长期可检索的部分。描述越具体，得到的回应越有价值。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第三步</span>
+            <h3>尊重不同经验层次的判断</h3>
+            <p>同一个釉面，藏友看到的是年代线索，手作者看到的是烧成难度，茶人看到的只是好不好用。三种视角并不互相否定。论坛鼓励把“我的经验是”与“我认为应该”分开表述，让讨论保持可检验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第四步</span>
+            <h3>把线上认识的人带到线下来</h3>
+            <p>论坛的许多频道都设有“线下碰面”标签。小规模雅集是这座城市里最容易被低估的社交方式——三十人以内，两三小时，一杯茶的距离，足够把一次线上回复变成一段可以持续交谈的关系。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="voice-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="voice-title">阁友说：来自不同频道的真实反响</h2>
+        <p>这些是论坛活跃成员在不同时间留下的短评，按频道归档。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">茶事品鉴</span>
+            <p>“跟着帖子做了两次对照冲泡，终于明白为什么同一款茶在别人手里更甜。一品阁论坛最有价值的地方是大家愿意把失败的过程也写出来。”</p>
+            <div class="card-meta"><span>—— 阁友 小满</span><span>2026-11</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">器物收藏</span>
+            <p>“我带着一只不确定年代的盏来提问，两位藏友分别从胎土和款识给了完全不同的方向，最后帮我避开了很贵的一次误判。”</p>
+            <div class="card-meta"><span>—— 阁友 陆生</span><span>2026-10</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">手作工艺</span>
+            <p>“现场演示做完，我才知道竹篾的干湿变化对收口影响这么大。后来我把自己的返工记录也发上来了，居然有人跟着改进了做法。”</p>
+            <div class="card-meta"><span>—— 阁友 叶青</span><span>2026-09</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于加入上海一品阁论坛、参与线下雅集与内容规范的集中答复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">加入上海一品阁论坛需要邀请码吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不需要。论坛目前对所有人开放阅读，注册后即可在频道内发帖与回复。仅在部分线下雅集与工作坊中，我们会优先考虑近期有公开分享记录的阁友，以保证现场讨论的质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">论坛的讨论是否允许涉及物品交易？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>一品阁论坛不设置交易频道，也不为任何私下的价格判断与买卖行为背书。讨论中如需提及购置渠道，请仅作经验性说明，避免报价与荐购引导；涉及个人交易的对话请自行移出论坛进行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我完全不懂茶和器物，会不会显得格格不入？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。新人答疑频道设有基础术语表与“第一只杯子怎么挑”一类的入门帖，志愿者会在两日内回复提问。论坛里很多资深成员的第一句提问也很朴素，讨论本来就该从不懂开始。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下雅集如何确认报名是否成功？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>每场活动帖顶部都会标明报名方式与人数上限，报名后主办方会在活动前三天统一确认。若人数已满，帖内会及时更新状态；你也可以先收藏该活动帖，以便接收补充名额信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">论坛的内容会被整理成公开资料吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>会。每个频道每季度会整理一份精选帖目录，供新加入的阁友按主题检索。整理时会保留原帖作者信息，并注明发布时间，方便后来者查考与引用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="join-title">把下一次下午茶，留给一品阁论坛的雅集</h2>
+        <p>无论你是第一次冲一杯茶，还是已经收藏了满柜器物，这里都有一位愿意认真听你讲完的人。注册、读帖、报名一场小规模雅集，通常就是最好的开始。</p>
+        <a class="btn btn-primary" href="#topics" id="joinBtn">立即浏览频道</a>
+        <button class="btn btn-ghost" id="copyLinkBtn">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>上海一品阁论坛</h3>
+        <p>以海派文化雅集为线索的城市交流社区，长期开放茶事品鉴、器物收藏、手作工艺与城市生活话题的公开讨论。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#topics">热门议题</a></li>
+          <li><a href="#salon">雅集活动</a></li>
+          <li><a href="#guides">入阁指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">注册成为阁友</a></li>
+          <li><a href="#salon">报名线下雅集</a></li>
+          <li><a href="#guides">阅读发帖规范</a></li>
+          <li><a href="#join">申请频道主持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>内容纠错：edit@yipinge-forum.example</li>
+          <li>活动合作：salon@yipinge-forum.example</li>
+          <li>服务时间：周二至周日 10:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 上海一品阁论坛 · 城市雅集交流社区</span>
+      <span>本站内容均为社区成员原创分享，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">参与反馈</h3>
+    <p>如果你发现了与茶事、器物或雅集信息有关的问题，请简要说明。论坛编辑部会在一周内查核并回复。</p>
+    <textarea id="modalText" placeholder="请写下你的反馈内容，例如活动信息有误、内容出处需要补充等"></textarea>
+    <button class="modal-close" id="modalSubmit">提交反馈</button>
+    <button class="modal-close" id="modalCancel" style="background:#fff;color:var(--ink-2);border:1px solid var(--line);margin-left:.4rem">稍后再说</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 议题标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchInput = document.getElementById('topicSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 条议题';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- 点赞 / 收藏 / 分享 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这场雅集点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入我的雅集清单' : '已从清单移除');
+    });
+  });
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href + '#salon';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('活动链接已复制，可分享给阁友');
+        }).catch(function(){
+          showToast('分享链接：' + url);
+        });
+      }else{
+        showToast('分享链接：' + url);
+      }
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('joinBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('频道列表已在上方展开，可继续向下浏览');
+    document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        modalMask.classList.add('show');
+      });
+    }else{
+      modalMask.classList.add('show');
+    }
+  });
+  modalSubmit.addEventListener('click', function(){
+    var val = (modalText.value || '').trim();
+    if(val.length < 5){
+      showToast('请至少填写 5 个字，方便我们核对');
+      return;
+    }
+    modalMask.classList.remove('show');
+    modalText.value = '';
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  modalCancel.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.yipinge-forum.example/#website",
+      "url": "https://www.yipinge-forum.example/",
+      "name": "上海一品阁论坛",
+      "inLanguage": "zh-CN",
+      "description": "上海一品阁论坛是沪上海派文化雅集与茶事、器物、城市生活分享的交流平台。",
+      "publisher": { "@id": "https://www.yipinge-forum.example/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.yipinge-forum.example/#org",
+      "name": "上海一品阁论坛",
+      "url": "https://www.yipinge-forum.example/",
+      "description": "以海派文化雅集为线索的城市交流社区，开放茶事品鉴、器物收藏、手作工艺与城市生活话题的公开讨论。",
+      "email": "salon@yipinge-forum.example",
+      "areaServed": "上海",
+      "foundingDate": "2019-05-18"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "加入上海一品阁论坛需要邀请码吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不需要。论坛对所有用户开放阅读，注册后即可在频道内发帖与回复。" }
+        },
+        {
+          "@type": "Question",
+          "name": "论坛的讨论是否允许涉及物品交易？",
+          "acceptedAnswer": { "@type": "Answer", "text": "论坛不设置交易频道，也不为私下的价格判断与买卖行为背书。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>
